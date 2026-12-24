@@ -73,7 +73,6 @@ public class LikeList extends DevFrame {
 		combo.addActionListener(e -> updatelist(field.getText()));
 		panel3.add(combo);
 
-
 		panel_sh = new DevPanel(new BorderLayout());
 		panel.add(panel_sh);
 
@@ -165,11 +164,9 @@ public class LikeList extends DevFrame {
 
 				cnt++;
 			}
-			
 
 			while (cnt < 3) {
-				DevPanel panel_n = new DevPanel(null);
-				panel.add(panel_n);
+				panel.add(new DevPanel(null));
 				cnt++;
 			}
 
@@ -189,7 +186,6 @@ public class LikeList extends DevFrame {
 			label.addMouseListener(new MouseAdapter() {
 				@Override
 				public void mousePressed(MouseEvent e) {
-
 					dispose();
 					new Search(LikeList.this, "");
 

@@ -16,7 +16,7 @@ public class DBManager {
 	public static Statement st;
 	public static Connection cn;
 	public static String path = System.getProperty("user.dir").replace("\\", "/") + "/datafiles/";
-	String name[] = { "cart", "category", "like", "pcset", "product", "subcategory", "user" };
+	String name[] = { "cart", "category", "like", "pccart", "pcset", "product", "subcategory", "user" };
 
 	public DBManager() {
 		try {
@@ -26,7 +26,8 @@ public class DBManager {
 			st = cn.createStatement();
 			try {
 				st.executeUpdate("CREATE SCHEMA IF NOT EXISTS `pcdb`;\r\n" + "\r\n" + "USE `pcdb`;\r\n" + "\r\n"
-						+ "DROP TABLE IF EXISTS `pcset`;\r\n" + "DROP TABLE IF EXISTS `like`;\r\n"
+						+ "DROP TABLE IF EXISTS `pccart`;\r\n" + "DROP TABLE IF EXISTS `pcset`;\r\n"
+						+ "DROP TABLE IF EXISTS `like`;\r\n"
 						+ "DROP TABLE IF EXISTS `cart`;\r\n" + "DROP TABLE IF EXISTS `product`;\r\n"
 						+ "DROP TABLE IF EXISTS `subcategory`;\r\n" + "DROP TABLE IF EXISTS `category`;\r\n"
 						+ "DROP TABLE IF EXISTS `user`;");
@@ -40,6 +41,7 @@ public class DBManager {
 					+ "\r\n"
 					+ "USE `pcdb`;\r\n"
 					+ "\r\n"
+					+ "DROP TABLE IF EXISTS `pccart`;\r\n"
 					+ "DROP TABLE IF EXISTS `pcset`;\r\n"
 					+ "DROP TABLE IF EXISTS `like`;\r\n"
 					+ "DROP TABLE IF EXISTS `cart`;\r\n"
@@ -134,7 +136,24 @@ public class DBManager {
 					+ "  CONSTRAINT `fk_pcset_psu` FOREIGN KEY (`psu_pno`) REFERENCES `pcdb`.`product` (`pno`),\r\n"
 					+ "  CONSTRAINT `fk_pcset_ssd` FOREIGN KEY (`ssd_pno`) REFERENCES `pcdb`.`product` (`pno`),\r\n"
 					+ "  CONSTRAINT `fk_pcset_case` FOREIGN KEY (`case_pno`) REFERENCES `pcdb`.`product` (`pno`),\r\n"
-					+ "  CONSTRAINT `fk_pcset_cooler` FOREIGN KEY (`cooler_pno`) REFERENCES `pcdb`.`product` (`pno`));";
+					+ "  CONSTRAINT `fk_pcset_cooler` FOREIGN KEY (`cooler_pno`) REFERENCES `pcdb`.`product` (`pno`));\r\n"
+					+ "\r\n"
+					
+					//PC세트 장바구니
+					+ "CREATE TABLE `pcdb`.`pccart` (\r\n"
+					+ "  `pcno` INT UNSIGNED NOT NULL AUTO_INCREMENT,\r\n"
+					+ "  `uno` INT UNSIGNED NOT NULL,\r\n"
+					+ "  `setno` INT UNSIGNED NOT NULL,\r\n"
+					+ "  `pcdate` DATETIME NULL DEFAULT NULL,\r\n"
+					+ "  PRIMARY KEY (`pcno`),\r\n"
+					+ "  INDEX `fk_pccart_user_idx` (`uno`),\r\n"
+					+ "  INDEX `fk_pccart_pcset_idx` (`setno`),\r\n"
+					+ "  CONSTRAINT `fk_pccart_user`\r\n"
+					+ "    FOREIGN KEY (`uno`) REFERENCES `pcdb`.`user` (`uno`)\r\n"
+					+ "    ON DELETE CASCADE ON UPDATE CASCADE,\r\n"
+					+ "  CONSTRAINT `fk_pccart_pcset`\r\n"
+					+ "    FOREIGN KEY (`setno`) REFERENCES `pcdb`.`pcset` (`setno`)\r\n"
+					+ "    ON DELETE CASCADE ON UPDATE CASCADE);";
 
 			st.execute(table);
 			insertData();
@@ -146,7 +165,7 @@ public class DBManager {
 	}
 
 	public void insertData() {
-		String[] tables = { "user", "category", "subcategory", "product", "cart", "like", "pcset" };
+		String[] tables = { "user", "category", "subcategory", "product", "cart", "like", "pcset", "pccart" };
 
 		try {
 			for (String table : tables) {
