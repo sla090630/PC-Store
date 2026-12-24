@@ -1,0 +1,24 @@
+package frame;
+
+import java.awt.BorderLayout;
+
+import component.DevFrame;
+import component.DevPanel;
+import jdbc.DBManager;
+
+public class LikeList extends DevFrame {
+	public LikeList(DevFrame bform) {
+		super("like", 500, 700, bform);
+		DevPanel panel = new DevPanel(new BorderLayout());
+		add(panel);
+		
+		
+		setVisible(true);
+	}
+
+	public static void main(String[] args) {
+		new DBManager();
+		new LikeList(null);
+	}
+
+}

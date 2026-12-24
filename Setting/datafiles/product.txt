@@ -1,0 +1,122 @@
+pno	sno	pname	pdesc	pprice	pstock
+1	1	인텔 코어 i3-14100F	4코어 8스레드 입문용 CPU. 내장그래픽이 없어 별도 그래픽카드가 필요합니다.	135000	40
+2	1	인텔 코어 i5-14400F	10코어 16스레드 가성비 게이밍 CPU.	235000	35
+3	1	인텔 코어 i5-14600K	14코어 20스레드 오버클럭 지원 게이밍 CPU.	369000	22
+4	1	인텔 코어 i7-14700K	20코어 28스레드 고성능 CPU. 게이밍과 작업 모두에 적합합니다.	540000	15
+5	1	인텔 코어 i9-14900K	24코어 32스레드 최상위 라인업 CPU.	720000	8
+6	1	인텔 코어 Ultra 5 245K	14코어 차세대 아키텍처 CPU. 전성비가 우수합니다.	389000	18
+7	1	인텔 코어 Ultra 7 265K	20코어 차세대 아키텍처 CPU. 멀티태스킹에 강합니다.	559000	12
+8	2	AMD 라이젠5 7500F	6코어 12스레드 AM5 입문용 CPU. 내장그래픽 없음.	189000	30
+9	2	AMD 라이젠5 7600	6코어 12스레드 AM5 CPU. 내장그래픽 포함.	239000	28
+10	2	AMD 라이젠5 9600X	6코어 12스레드 Zen5 아키텍처 CPU.	319000	20
+11	2	AMD 라이젠7 7700	8코어 16스레드 AM5 CPU. 쿨러 포함.	329000	25
+12	2	AMD 라이젠7 7800X3D	8코어 16스레드 3D V-Cache 탑재 게이밍 CPU.	519000	14
+13	2	AMD 라이젠7 9800X3D	8코어 16스레드 최신 3D V-Cache 게이밍 CPU.	649000	9
+14	2	AMD 라이젠9 7900X	12코어 24스레드 고성능 CPU.	459000	12
+15	2	AMD 라이젠9 7950X	16코어 32스레드 하이엔드 CPU.	629000	7
+16	3	삼성전자 DDR3 4GB PC3-12800	데스크탑용 DDR3 1600MHz 메모리.	15000	50
+17	3	삼성전자 DDR3 8GB PC3-12800	데스크탑용 DDR3 1600MHz 8GB 메모리.	25000	45
+18	3	SK하이닉스 DDR3 8GB PC3L-12800	저전력 DDR3L 1600MHz 8GB 메모리.	28000	30
+19	4	삼성전자 DDR4 8GB PC4-25600	데스크탑용 DDR4 3200MHz 8GB 메모리.	29000	80
+20	4	삼성전자 DDR4 16GB PC4-25600	데스크탑용 DDR4 3200MHz 16GB 메모리.	52000	70
+21	4	SK하이닉스 DDR4 16GB PC4-25600	데스크탑용 DDR4 3200MHz 16GB 메모리.	50000	60
+22	4	G.SKILL Ripjaws V DDR4 16GB(8GBx2) 3200	방열판 장착 DDR4 3200MHz 듀얼 키트.	62000	40
+23	4	Corsair Vengeance LPX DDR4 32GB(16GBx2) 3200	저형 방열판 DDR4 3200MHz 32GB 키트.	98000	33
+24	4	TeamGroup T-Force Vulcan Z DDR4 32GB(16GBx2) 3600	DDR4 3600MHz 32GB 듀얼 키트.	105000	25
+25	5	삼성전자 DDR5 16GB PC5-44800	데스크탑용 DDR5 5600MHz 16GB 메모리.	68000	60
+26	5	삼성전자 DDR5 32GB PC5-44800	데스크탑용 DDR5 5600MHz 32GB 메모리.	125000	45
+27	5	SK하이닉스 DDR5 16GB PC5-44800	데스크탑용 DDR5 5600MHz 16GB 메모리.	65000	50
+28	5	G.SKILL Ripjaws S5 DDR5 32GB(16GBx2) 6000	DDR5 6000MHz 32GB 듀얼 키트.	142000	30
+29	5	Corsair Vengeance DDR5 32GB(16GBx2) 6000	DDR5 6000MHz 32GB 듀얼 키트.	148000	28
+30	5	G.SKILL Trident Z5 RGB DDR5 32GB(16GBx2) 6400	RGB 조명 DDR5 6400MHz 32GB 키트.	175000	18
+31	5	TeamGroup T-Force Delta RGB DDR5 64GB(32GBx2) 6000	RGB 조명 DDR5 6000MHz 64GB 대용량 키트.	285000	10
+32	6	ASUS PRIME B760-P D4	인텔 B760 칩셋 ATX 메인보드. DDR4 지원.	148000	20
+33	6	MSI PRO B760-P WIFI DDR4	인텔 B760 칩셋 ATX 메인보드. 무선랜 내장.	165000	18
+34	6	GIGABYTE B650 EAGLE AX	"AMD B650 칩셋 ATX 메인보드. AM5 소켓, 무선랜 내장."	190000	16
+35	6	ASUS TUF GAMING B650-PLUS WIFI	AMD B650 칩셋 ATX 메인보드. 내구성 중심 설계.	255000	14
+36	6	MSI MAG Z790 TOMAHAWK WIFI	인텔 Z790 칩셋 ATX 메인보드. 오버클럭 지원.	350000	10
+37	6	ASUS ROG STRIX X670E-E GAMING WIFI	AMD X670E 칩셋 ATX 하이엔드 메인보드.	560000	5
+38	7	ASUS PRIME B760M-K D4	인텔 B760 칩셋 M-ATX 메인보드. DDR4 지원.	115000	25
+39	7	MSI PRO B760M-E DDR4	인텔 B760 칩셋 M-ATX 메인보드. 보급형 모델.	105000	28
+40	7	GIGABYTE B650M K	AMD B650 칩셋 M-ATX 메인보드. AM5 소켓.	135000	20
+41	7	ASRock B650M-HDV/M.2	AMD B650 칩셋 M-ATX 가성비 메인보드.	125000	22
+42	7	ASUS TUF GAMING B760M-PLUS WIFI D4	인텔 B760 칩셋 M-ATX 메인보드. 무선랜 내장.	195000	15
+43	7	MSI MAG B650M MORTAR WIFI	AMD B650 칩셋 M-ATX 메인보드. 강화된 전원부.	230000	12
+44	8	ASUS ROG STRIX B760-I GAMING WIFI	인텔 B760 칩셋 Mini-ITX 메인보드.	330000	8
+45	8	GIGABYTE B650I AORUS ULTRA	AMD B650 칩셋 Mini-ITX 메인보드.	360000	6
+46	8	ASRock B650E PG-ITX WIFI	AMD B650E 칩셋 Mini-ITX 메인보드.	340000	7
+47	9	MSI 지포스 RTX 4060 VENTUS 2X 8GB	풀HD 게이밍에 적합한 보급형 그래픽카드.	385000	25
+48	9	GIGABYTE 지포스 RTX 4060 Ti WINDFORCE 8GB	QHD 게이밍 입문용 그래픽카드.	500000	18
+49	9	ASUS 지포스 RTX 4070 SUPER DUAL 12GB	QHD 고주사율 게이밍용 그래픽카드.	820000	12
+50	9	MSI 지포스 RTX 4070 Ti SUPER VENTUS 3X 16GB	"QHD 하이엔드, 4K 입문용 그래픽카드."	1150000	9
+51	9	GIGABYTE 지포스 RTX 4080 SUPER WINDFORCE 16GB	4K 게이밍용 고성능 그래픽카드.	1400000	6
+52	9	ASUS 지포스 RTX 5070 DUAL 12GB	차세대 아키텍처 QHD 게이밍 그래픽카드.	880000	14
+53	9	MSI 지포스 RTX 5070 Ti GAMING TRIO 16GB	차세대 아키텍처 4K 게이밍 그래픽카드.	1200000	8
+54	9	ASUS 지포스 RTX 5080 PRIME 16GB	차세대 아키텍처 하이엔드 그래픽카드.	1600000	5
+55	10	SAPPHIRE 라데온 RX 7600 PULSE 8GB	풀HD 게이밍용 가성비 그래픽카드.	350000	20
+56	10	XFX 라데온 RX 7700 XT SPEEDSTER 12GB	QHD 게이밍용 그래픽카드.	520000	13
+57	10	SAPPHIRE 라데온 RX 7800 XT PULSE 16GB	QHD 고주사율 게이밍용 그래픽카드.	680000	11
+58	10	ASUS 라데온 RX 9070 XT TUF GAMING 16GB	차세대 아키텍처 4K 게이밍 그래픽카드.	950000	7
+59	10	SAPPHIRE 라데온 RX 7900 XTX NITRO+ 24GB	대용량 메모리 하이엔드 그래픽카드.	1250000	4
+60	11	ASRock 인텔 Arc A380 Challenger 6GB	사무용 및 가벼운 게임용 보급형 그래픽카드.	150000	15
+61	11	ASRock 인텔 Arc B570 Challenger 10GB	풀HD 게이밍용 보급형 그래픽카드.	300000	12
+62	11	ASRock 인텔 Arc B580 Challenger 12GB	풀HD~QHD 게이밍용 그래픽카드.	340000	10
+63	12	마이크로닉스 Classic II 600W 80PLUS Bronze	80PLUS 브론즈 인증 600W 파워서플라이.	55000	40
+64	12	마이크로닉스 Classic II 700W 80PLUS Bronze	80PLUS 브론즈 인증 700W 파워서플라이.	68000	35
+65	12	시소닉 S12III 650W 80PLUS Bronze	80PLUS 브론즈 인증 650W 파워서플라이.	78000	20
+66	12	FSP HYPER K 600W 80PLUS Bronze	80PLUS 브론즈 인증 600W 파워서플라이.	52000	30
+67	13	마이크로닉스 ASTRO GX 750W 80PLUS Gold	80PLUS 골드 인증 750W 파워서플라이.	105000	25
+68	13	Corsair RM750e 80PLUS Gold	80PLUS 골드 인증 750W 풀모듈러 파워서플라이.	135000	22
+69	13	FSP Hydro G Pro 850W 80PLUS Gold	80PLUS 골드 인증 850W 풀모듈러 파워서플라이.	145000	18
+70	13	ASUS TUF Gaming 850W 80PLUS Gold	80PLUS 골드 인증 850W 파워서플라이.	160000	15
+71	13	Seasonic FOCUS GX-750 80PLUS Gold	80PLUS 골드 인증 750W 풀모듈러 파워서플라이.	165000	14
+72	13	Corsair RM1000e 80PLUS Gold	80PLUS 골드 인증 1000W 풀모듈러 파워서플라이.	215000	10
+73	14	FSP Hydro PTM Pro 850W 80PLUS Platinum	80PLUS 플래티넘 인증 850W 풀모듈러 파워서플라이.	205000	10
+74	14	be quiet! Straight Power 11 750W 80PLUS Platinum	저소음 설계 80PLUS 플래티넘 750W 파워서플라이.	210000	8
+75	14	Seasonic PRIME PX-850 80PLUS Platinum	80PLUS 플래티넘 인증 850W 풀모듈러 파워서플라이.	280000	6
+76	14	Corsair HX1000i 80PLUS Platinum	80PLUS 플래티넘 인증 1000W 디지털 제어 파워서플라이.	330000	5
+77	15	WD Blue SA510 SATA SSD 500GB	SATA 인터페이스 500GB 일반용 SSD.	62000	40
+78	15	삼성전자 870 EVO SATA SSD 500GB	SATA 인터페이스 500GB SSD. 안정적인 성능.	70000	45
+79	15	Crucial MX500 SATA SSD 1TB	SATA 인터페이스 1TB SSD.	105000	30
+80	15	삼성전자 870 EVO SATA SSD 1TB	SATA 인터페이스 1TB SSD.	120000	35
+81	15	삼성전자 870 EVO SATA SSD 2TB	SATA 인터페이스 2TB 대용량 SSD.	230000	15
+82	16	Kingston NV3 M.2 NVMe 500GB	PCIe 4.0 NVMe 500GB SSD. 보급형 모델.	55000	50
+83	16	Kingston NV3 M.2 NVMe 1TB	PCIe 4.0 NVMe 1TB SSD. 보급형 모델.	85000	40
+84	16	삼성전자 990 EVO M.2 NVMe 1TB	M.2 NVMe 1TB SSD. 전성비가 우수합니다.	115000	30
+85	16	Crucial T500 M.2 NVMe 1TB	PCIe 4.0 NVMe 1TB SSD.	135000	25
+86	16	SK하이닉스 Platinum P41 M.2 NVMe 1TB	PCIe 4.0 NVMe 1TB 고성능 SSD.	140000	22
+87	16	WD Black SN850X M.2 NVMe 1TB	PCIe 4.0 NVMe 1TB 게이밍용 SSD.	150000	20
+88	16	삼성전자 990 PRO M.2 NVMe 1TB	PCIe 4.0 NVMe 1TB 고성능 SSD.	160000	24
+89	16	삼성전자 990 PRO M.2 NVMe 2TB	PCIe 4.0 NVMe 2TB 대용량 고성능 SSD.	280000	12
+90	17	Phanteks Enthoo Pro 2	대형 확장성을 갖춘 풀타워 케이스.	250000	6
+91	17	Corsair 7000D AIRFLOW	통풍 중심 설계의 풀타워 케이스.	290000	5
+92	17	Fractal Design Define 7 XL	저소음 설계의 대형 풀타워 케이스.	330000	4
+93	18	darkFlash DLM21	M-ATX/ATX 호환 가성비 미들타워 케이스.	55000	40
+94	18	앱코 NCORE G30	강화유리 측면 미들타워 케이스.	60000	35
+95	18	NZXT H510 Flow	통풍 강화형 미들타워 케이스.	105000	20
+96	18	Cooler Master MasterBox TD500 Mesh	메쉬 전면 패널의 미들타워 케이스.	120000	18
+97	18	Corsair 4000D Airflow	에어플로우 중심 미들타워 케이스.	130000	22
+98	18	Lian Li LANCOOL 216	대형 팬 기본 장착 미들타워 케이스.	150000	15
+99	18	Fractal Design North	우드 패널이 적용된 디자인 미들타워 케이스.	220000	8
+100	19	Cooler Master Q300L	M-ATX 지원 컴팩트 미니타워 케이스.	70000	20
+101	19	Thermaltake Core V1	Mini-ITX 지원 큐브형 미니 케이스.	75000	12
+102	19	Fractal Design Node 304	Mini-ITX 지원 소형 케이스. 저장장치 확장성 우수.	140000	8
+103	19	NZXT H1 V2	수랭 쿨러와 파워가 포함된 Mini-ITX 케이스.	420000	4
+104	20	Thermalright Assassin X 120 R SE	가성비 싱글타워 공랭 쿨러.	20000	60
+105	20	DEEPCOOL AK400	싱글타워 공랭 쿨러. 보급형 CPU에 적합합니다.	30000	50
+106	20	Thermalright Peerless Assassin 120 SE	듀얼타워 구조의 고성능 공랭 쿨러.	38000	45
+107	20	Cooler Master Hyper 212 Black	검은색 싱글타워 공랭 쿨러.	40000	35
+108	20	DEEPCOOL AK620	듀얼타워 고성능 공랭 쿨러.	62000	25
+109	20	Noctua NH-U12S	저소음 싱글타워 공랭 쿨러.	100000	12
+110	20	Noctua NH-D15	대형 듀얼타워 하이엔드 공랭 쿨러.	140000	10
+111	21	DEEPCOOL LE520 240mm	240mm 라디에이터 일체형 수랭 쿨러.	70000	20
+112	21	Arctic Liquid Freezer III 280	280mm 라디에이터 일체형 수랭 쿨러.	110000	14
+113	21	Corsair iCUE H100i ELITE 240mm	240mm 일체형 수랭 쿨러. LCD 캡 포함.	190000	10
+114	21	Lian Li Galahad II 360	360mm 라디에이터 일체형 수랭 쿨러.	210000	8
+115	21	NZXT Kraken 360	360mm 일체형 수랭 쿨러. LCD 디스플레이 탑재.	280000	6
+116	22	Arctic P12 PWM PST 120mm	PWM 제어 지원 120mm 케이스 팬.	8000	100
+117	22	Cooler Master SickleFlow 120 ARGB	ARGB 조명 120mm 케이스 팬.	12000	70
+118	22	Corsair AF120 ELITE	저소음 120mm 케이스 팬.	18000	50
+119	22	DEEPCOOL FC120 3팩	ARGB 조명 120mm 케이스 팬 3개 세트.	28000	40
+120	22	Noctua NF-A12x25 PWM	저소음 고성능 120mm 케이스 팬.	45000	30
+121	22	Lian Li UNI FAN SL120 V2 3팩	연결형 설계 120mm ARGB 팬 3개 세트.	85000	20

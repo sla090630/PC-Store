@@ -1,0 +1,10 @@
+package frame;
+
+import component.DevFrame;
+
+public class LikeList extends DevFrame {
+	public LikeList(DevFrame bform) {
+super("", 500, 700,bform) 
+	}
+
+}

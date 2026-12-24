@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename local variable &apos;panel6&apos; in &apos;frame.PcInfo.PcInfo(...)&apos; to &apos;panel7&apos;&#x0D;&#x0A;- Original project: &apos;Project&apos;&#x0D;&#x0A;- Original element: &apos;frame.PcInfo.PcInfo(DevFrame, int).panel6&apos;&#x0D;&#x0A;- Renamed element: &apos;panel6&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename local variable &apos;panel6&apos;" id="org.eclipse.jdt.ui.rename.local.variable" input="/src&lt;frame{PcInfo.java[PcInfo~PcInfo~QDevFrame;~I@panel6!3022!3117!3031!3036!QDevPanel;!0!false" name="panel7" references="true" stamp="1797493682634" version="1.0"/>
+</session>

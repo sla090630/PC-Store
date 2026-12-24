@@ -1,0 +1,116 @@
+CREATE SCHEMA IF NOT EXISTS `pcdb`;
+
+USE `pcdb`;
+
+DROP TABLE IF EXISTS `pcset`;
+DROP TABLE IF EXISTS `like`;
+DROP TABLE IF EXISTS `cart`;
+DROP TABLE IF EXISTS `product`;
+DROP TABLE IF EXISTS `subcategory`;
+DROP TABLE IF EXISTS `category`;
+DROP TABLE IF EXISTS `user`;
+
+CREATE TABLE `pcdb`.`user` (
+  `uno` INT UNSIGNED NOT NULL,
+  `uid` VARCHAR(20) NULL,
+  `upw` VARCHAR(20) NULL,
+  `uname` VARCHAR(20) NULL,
+`upoint` INT UNSIGNED NOT NULL DEFAULT 0,
+  `umail` VARCHAR(45) NULL,
+  `uphone` VARCHAR(45) NULL,
+  PRIMARY KEY (`uno`));
+
+CREATE TABLE `pcdb`.`category` (
+  `cno` INT UNSIGNED NOT NULL,
+  `cname` VARCHAR(45) NULL,
+  PRIMARY KEY (`cno`));
+
+
+
+CREATE TABLE `pcdb`.`subcategory` (
+  `sno` INT UNSIGNED NOT NULL,
+  `cno` INT UNSIGNED NOT NULL,
+  `sname` VARCHAR(45) NULL,
+  PRIMARY KEY (`sno`),
+  INDEX `fk_subcategory_category_idx` (`cno`),
+  CONSTRAINT `fk_subcategory_category`
+    FOREIGN KEY (`cno`) REFERENCES `pcdb`.`category` (`cno`)
+    ON DELETE CASCADE ON UPDATE CASCADE);
+
+
+
+CREATE TABLE `pcdb`.`product` (
+  `pno` INT UNSIGNED NOT NULL,
+  `sno` INT UNSIGNED NOT NULL,
+  `pname` VARCHAR(100) NULL,
+  `pdesc` VARCHAR(255) NULL,
+  `pprice` INT UNSIGNED NULL,
+  `pstock` INT UNSIGNED NOT NULL DEFAULT 0,
+  PRIMARY KEY (`pno`),
+  INDEX `fk_product_subcategory_idx` (`sno`),
+  CONSTRAINT `fk_product_subcategory`
+    FOREIGN KEY (`sno`) REFERENCES `pcdb`.`subcategory` (`sno`)
+    ON DELETE CASCADE ON UPDATE CASCADE);
+
+
+
+
+CREATE TABLE `pcdb`.`cart` (
+  `cartno` INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  `uno` INT UNSIGNED NOT NULL,
+  `pno` INT UNSIGNED NOT NULL,
+  `cqty` INT UNSIGNED NOT NULL DEFAULT 1,
+  `ctype` TINYINT UNSIGNED NOT NULL DEFAULT 1,
+  `cdate` DATETIME NULL DEFAULT NULL,
+  `cdays` TINYINT UNSIGNED NULL DEFAULT NULL,
+  PRIMARY KEY (`cartno`),
+  INDEX `fk_cart_user_idx` (`uno`),
+  INDEX `fk_cart_product_idx` (`pno`),
+  CONSTRAINT `chk_cart_ctype` CHECK (`ctype` IN (1, 2, 3)),
+  CONSTRAINT `chk_cart_cdays` CHECK (`cdays` IS NULL OR `cdays` BETWEEN 1 AND 30),
+  CONSTRAINT `fk_cart_user`
+    FOREIGN KEY (`uno`) REFERENCES `pcdb`.`user` (`uno`)
+    ON DELETE CASCADE ON UPDATE CASCADE,
+  CONSTRAINT `fk_cart_product`
+    FOREIGN KEY (`pno`) REFERENCES `pcdb`.`product` (`pno`)
+    ON DELETE CASCADE ON UPDATE CASCADE);
+
+
+
+CREATE TABLE `pcdb`.`like` (
+  `uno` INT UNSIGNED NOT NULL,
+  `pno` INT UNSIGNED NOT NULL,
+  PRIMARY KEY (`uno`, `pno`),
+  INDEX `fk_like_product_idx` (`pno`),
+  CONSTRAINT `fk_like_user`
+    FOREIGN KEY (`uno`) REFERENCES `pcdb`.`user` (`uno`)
+    ON DELETE CASCADE ON UPDATE CASCADE,
+  CONSTRAINT `fk_like_product`
+    FOREIGN KEY (`pno`) REFERENCES `pcdb`.`product` (`pno`)
+    ON DELETE CASCADE ON UPDATE CASCADE);
+
+
+
+CREATE TABLE `pcdb`.`pcset` (
+  `setno` INT UNSIGNED NOT NULL,
+  `setname` VARCHAR(100) NULL,
+  `setdesc` VARCHAR(255) NULL,
+  `setprice` INT UNSIGNED NULL,
+  `setstock` INT UNSIGNED NOT NULL DEFAULT 0,
+  `cpu_pno` INT UNSIGNED NOT NULL,
+  `ram_pno` INT UNSIGNED NOT NULL,
+  `mb_pno` INT UNSIGNED NOT NULL,
+  `gpu_pno` INT UNSIGNED NOT NULL,
+  `psu_pno` INT UNSIGNED NOT NULL,
+  `ssd_pno` INT UNSIGNED NOT NULL,
+  `case_pno` INT UNSIGNED NOT NULL,
+  `cooler_pno` INT UNSIGNED NOT NULL,
+  PRIMARY KEY (`setno`),
+  CONSTRAINT `fk_pcset_cpu` FOREIGN KEY (`cpu_pno`) REFERENCES `pcdb`.`product` (`pno`),
+  CONSTRAINT `fk_pcset_ram` FOREIGN KEY (`ram_pno`) REFERENCES `pcdb`.`product` (`pno`),
+  CONSTRAINT `fk_pcset_mb` FOREIGN KEY (`mb_pno`) REFERENCES `pcdb`.`product` (`pno`),
+  CONSTRAINT `fk_pcset_gpu` FOREIGN KEY (`gpu_pno`) REFERENCES `pcdb`.`product` (`pno`),
+  CONSTRAINT `fk_pcset_psu` FOREIGN KEY (`psu_pno`) REFERENCES `pcdb`.`product` (`pno`),
+  CONSTRAINT `fk_pcset_ssd` FOREIGN KEY (`ssd_pno`) REFERENCES `pcdb`.`product` (`pno`),
+  CONSTRAINT `fk_pcset_case` FOREIGN KEY (`case_pno`) REFERENCES `pcdb`.`product` (`pno`),
+  CONSTRAINT `fk_pcset_cooler` FOREIGN KEY (`cooler_pno`) REFERENCES `pcdb`.`product` (`pno`));
