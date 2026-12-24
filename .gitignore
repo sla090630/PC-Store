@@ -1,0 +1,22 @@
+# Eclipse Workspace
+.metadata/
+
+# Eclipse 컴파일 결과물
+**/bin/
+
+# Java 컴파일 파일
+*.class
+
+# 로그 및 임시 파일
+*.log
+*.tmp
+*.bak
+*.swp
+
+# 운영체제 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VSCode 개인 설정
+.vscode/
