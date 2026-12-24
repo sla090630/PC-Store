@@ -165,6 +165,7 @@ public class LikeList extends DevFrame {
 
 				cnt++;
 			}
+			
 
 			while (cnt < 3) {
 				DevPanel panel_n = new DevPanel(null);
